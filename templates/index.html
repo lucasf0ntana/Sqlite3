@@ -1,0 +1,26 @@
+{% extends 'base.html'%}
+{% block conteudo %}
+<h1>Biblioteca</h1>
+
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: left;">
+    <thead>
+        <tr>
+            {% for key in biblioteca[0].keys() %}
+                <th style="padding: 8px;">{{ key.upper().replace("_", " ") }}</th>
+            {% endfor %}
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in biblioteca %}
+            <tr>
+                {% for value in item.values() %}
+                    <td style="padding: 8px;">{{ value }}</td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock conteudo %}
+
+<style>
+</style>

@@ -1,0 +1,57 @@
+[
+    {
+        "isbn": "978-8535914849",
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "genero": "Distopia",
+        "ano_publicacao": 1949,
+        "editora": "Companhia das Letras",
+        "paginas": 416,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 2"
+    },
+    {
+        "isbn": "1000",
+        "titulo": "Oiii",
+        "autor": "123012",
+        "genero": "31",
+        "ano_publicacao": 12,
+        "editora": "23",
+        "paginas": 3,
+        "status": "disponivel",
+        "localizacao": "123"
+    },
+    {
+        "isbn": "1",
+        "titulo": "Weber",
+        "autor": "123",
+        "genero": "3",
+        "ano_publicacao": 12,
+        "editora": "23",
+        "paginas": 3,
+        "status": "disponivel",
+        "localizacao": "123"
+    },
+    {
+        "ano_publicacao": 1959,
+        "autor": "Orwell",
+        "editora": "Companhia das Orelhas",
+        "genero": "Pistola",
+        "isbn": "978",
+        "localizacao": "Estante A0, Prateleira 67",
+        "paginas": 4,
+        "status": "cabo tudo fi",
+        "titulo": "1984"
+    },
+    {
+        "isbn": "123",
+        "titulo": "we",
+        "autor": "we",
+        "genero": "we",
+        "ano_publicacao": 122,
+        "editora": "we",
+        "paginas": 21,
+        "status": "disponivel",
+        "localizacao": "we"
+    }
+]
